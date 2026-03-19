@@ -1,0 +1,39 @@
+{
+    "id": "4d9e6084-51b7-4b7c-aa55-3f17abb2acfd",
+    "name": "NLT-BC",
+    "publisher": "Shaligram Publisher",
+    "version": "1.0.0.5",
+    "brief": "",
+    "description": "",
+    "privacyStatement": "",
+    "EULA": "",
+    "help": "",
+    "url": "",
+    "logo": "",
+    "dependencies": [
+        {
+            "id": "3bc99897-3963-46a2-b250-978198461fee",
+            "name": "OES-Base",
+            "version": "26.0.0.1",
+            "publisher": "Xenatus Global"
+        }
+    ],
+    "screenshots": [],
+    "platform": "1.0.0.0",
+    "application": "26.5.38752.38944",
+    "idRanges": [
+        {
+            "from": 50100,
+            "to": 50149
+        }
+    ],
+    "resourceExposurePolicy": {
+        "allowDebugging": false,
+        "allowDownloadingSource": false,
+        "includeSourceInSymbolFile": false
+    },
+    "runtime": "15.0",
+    "features": [
+        "NoImplicitWith"
+    ]
+}
